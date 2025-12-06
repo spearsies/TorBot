@@ -22,18 +22,18 @@ decorator==5.1.1 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
 exceptiongroup==1.1.3 ; python_version >= "3.9" and python_version < "3.11" \
     --hash=sha256:097acd85d473d75af5bb98e41b61ff7fe35efe6675e4f9370ec6ec5126d160e9 \
     --hash=sha256:343280667a4585d195ca1cf9cef84a4e178c4b6cf2274caef9859782b567d5e3
-h11==0.14.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
-    --hash=sha256:8f19fbbe99e72420ff35c00b27a34cb9937e902a8b810e2c88300c6f0a3b699d \
-    --hash=sha256:e3fe4ac4b851c468cc8363d500db52c2ead036020723024a109d37346efaa761
+h11==0.16.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
+    --hash=sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1 \
+    --hash=sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86
 httpcore==0.18.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
     --hash=sha256:13b5e5cd1dca1a6636a6aaea212b19f4f85cd88c366a2b82304181b769aab3c9 \
     --hash=sha256:adc5398ee0a476567bf87467063ee63584a8bce86078bf748e48754f60202ced
 httpx[socks]==0.25.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
     --hash=sha256:181ea7f8ba3a82578be86ef4171554dd45fec26a02556a744db029a0a27b7100 \
     --hash=sha256:47ecda285389cb32bb2691cc6e069e3ab0205956f681c5b2ad2325719751d875
-idna==3.3 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
-    --hash=sha256:84d9dd047ffa80596e0f246e2eab0b391788b0503584e8945f2368256d2735ff \
-    --hash=sha256:9d643ff0a55b762d5cdb124b8eaa99c66322e2157b69160bc32796e824360e6d
+idna==3.7 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
+    --hash=sha256:028ff3aadf0609c1fd278d8ea3089299412a7a8b9bd005dd08b9f8285bcb5cfc \
+    --hash=sha256:82fee1fc78add43492d3a1898bfa6d8a904cc97d8427f683ed8e798d07761aa0
 igraph==0.10.6 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
     --hash=sha256:053cdff880e46dca5a754777a5b2d68e904e82e831c6eb8ba7fdaed8d004a888 \
     --hash=sha256:06ca4879236cbb52dd33ddb8e5d562b387f91607fe2bc5f277054778560448c2 \
@@ -250,9 +250,9 @@ treelib==1.7.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
 unipath==1.1 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
     --hash=sha256:09839adcc72e8a24d4f76d63656f30b5a1f721fc40c9bcd79d8c67bdd8b47dae \
     --hash=sha256:e6257e508d8abbfb6ddd8ec357e33589f1f48b1599127f23b017124d90b0fff7
-urllib3==2.5.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
-    --hash=sha256:3fc47733c7e419d4bc3f6b3dc2b4f890bb743906a30d56ba4a5bfa4bbff92760 \
-    --hash=sha256:e6b01673c0fa6a13e374b50871808eb3bf7046c4b125b216f6bf1cc604cff0dc
+urllib3==2.6.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
+    --hash=sha256:c90f7a39f716c572c4e3e58509581ebd83f9b59cced005b7db7ad2d22b0db99f \
+    --hash=sha256:cb9bcef5a4b345d5da5d145dc3e30834f58e8018828cbc724d30b4cb7d4d49f1
 validators==0.20.0 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
     --hash=sha256:24148ce4e64100a2d5e267233e23e7afeb55316b47d30faae7eb6e7292bc226a
 yattag==1.15.1 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
@@ -261,7 +261,7 @@ yattag==1.15.1 ; python_version >= "3.9" and python_full_version <= "3.11.4" \
 numpy~=1.24.4
 beautifulsoup4~=4.11.1
 sklearn~=0.0
-scikit-learn~=1.3.0
+scikit-learn~=1.5.0
 httpx[socks]~=0.25.0
 yattag~=1.15.1
 termcolor~=1.1.0
